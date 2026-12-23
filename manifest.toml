@@ -7,7 +7,7 @@ name = "my_capsule"
 description.en = "Custom Gemini capsule with SFTP access and HtmGem"
 description.fr = "Capsule Gemini personnalisée avec accès SFTP et HtmGem"
 
-version = "1.4.1~ynh2"
+version = "1.6.0~ynh1"
 
 maintainers = ["yalh76"]
 
@@ -60,8 +60,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://tildegit.org/sbgodin/HtmGem/archive/v1.4.1.tar.gz"
-    sha256 = "b0e3fcaf8d5ceb22f191dcacf31046d88bd70ffec5cc455e5b401aef76a9e42a"
+    url = "https://tildegit.org/Sbgodin/htmgem/archive/v1.6.0.tar.gz"
+    sha256 = "864bc5cc8d7a3380b6c60755769af2b921d42fab51facf1e0d1dca270e93e638"
     autoupdate.strategy = "latest_gitea_tag"
 
     [resources.system_user]
